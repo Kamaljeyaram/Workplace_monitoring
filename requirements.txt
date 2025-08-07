@@ -1,0 +1,6 @@
+insightface
+opencv-python
+numpy
+faiss-cpu
+onnxruntime
+pickle-mixin>=1.0.2
